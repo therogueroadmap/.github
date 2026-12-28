@@ -36,6 +36,7 @@ PLUGINS = (
     "rogue-road",
     "rogue-context-bar",
     "rogue-heroku-ops",
+    "rogue-advisor",
 )
 
 SVG_NS = "http://www.w3.org/2000/svg"
